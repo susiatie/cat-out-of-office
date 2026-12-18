@@ -1,4 +1,5 @@
 # Cat out-of-office auto-reply, one line for /output/entry.txt.
+# Management is asleep and will not be taking questions.
 import os
 
 REPLY = (
